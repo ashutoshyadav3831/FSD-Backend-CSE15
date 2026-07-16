@@ -1,0 +1,5 @@
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/ashutoshyadav3831/FSD-Backend-CSE15
+git push -u origin main
