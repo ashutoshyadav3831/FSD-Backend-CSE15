@@ -1,0 +1,22 @@
+{
+  "name": "reactapp",
+  "version": "1.0.0",
+  "description": "This is my first program",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ashutoshyadav3831/FSD-Backend-CSE15"
+  },
+  "license": "ISC",
+  "author": "Ashutosh Yadav",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
