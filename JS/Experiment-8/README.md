@@ -65,5 +65,5 @@ db.students.find()
 | Update | `updateOne()` / `updateMany()` |
 | Delete | `deleteOne()` / `deleteMany()` |
 
-## Result
+## Results
 Successfully performed MongoDB CRUD operations including inserting, retrieving, updating and deleting student records.
